@@ -248,9 +248,11 @@ modules:
     config-opts:
       - --disable-warnings
     sources:
-      - type: archive
-        url: https://git.savannah.gnu.org/cgit/denemo.git/snapshot/denemo-2.7.0.tar.gz
-        sha256: c0368f6faf6be3cbfc4e2364a8296109078ceca15658030bd4f7e74403a3acbc
+      # Changed from tarball to git because of server problems.
+      - type: git
+        url: https://https.git.savannah.gnu.org/git/denemo.git
+        tag: v2.7.0
+        commit: ceed2022c4aa7e0251720d6b0a47e7b81e47d061
     post-install:
       # Flatpak expects the icon to be under /app/share/icons
       - mv ${FLATPAK_DEST}/share/pixmaps/org.denemo.Denemo.png ${FLATPAK_DEST}/share/icons/hicolor/128x128/apps/org.denemo.Denemo.png
