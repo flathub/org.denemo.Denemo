@@ -259,3 +259,11 @@ modules:
       # Flatpak expects the icon to be under /app/share/icons
       - mv ${FLATPAK_DEST}/share/pixmaps/org.denemo.Denemo.png ${FLATPAK_DEST}/share/icons/hicolor/128x128/apps/org.denemo.Denemo.png
 
+  # Rebuild the fontconfig cache after all fonts are installed. The cache
+  # generated earlier in the build misses the truetype/denemo subdirectory,
+  # and since Flatpak zeroes file timestamps it is still considered valid,
+  # so Denemo's music symbols render as ordinary letters.
+  - name: font-cache
+    buildsystem: simple
+    build-commands:
+      - fc-cache -fsv
