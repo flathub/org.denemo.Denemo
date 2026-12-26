@@ -1,0 +1,19 @@
+diff --git a/org.denemo.Denemo.metainfo.xml.in b/org.denemo.Denemo.metainfo.xml.in
+index 1f905cef6..a14cca32f 100644
+--- a/org.denemo.Denemo.metainfo.xml.in
++++ b/org.denemo.Denemo.metainfo.xml.in
+@@ -65,11 +65,11 @@
+     <keyword>Music</keyword>
+  </keywords>
+  <releases>
+- <release type="stable" version="2.7.0" date="2026-12-09" />
++ <release type="stable" version="2.7.0"  date="2026-12-09" />
++ <release type="stable" version="2.6.49" date="2025-09-07" />
+  <release type="stable" version="2.6.44" date="2025-03-06" />
+  <release type="stable" version="2.6.34" date="2023-11-05" />
+- <release type="stable" version="2.6.0" date="2022-03-11" />
+- <release type="stable" version="2.6.49" date="2025-09-07" />
++ <release type="stable" version="2.6.0"  date="2022-03-11" />
+  </releases>
+  <content_rating type="oars-1.1" />
+ </component>
