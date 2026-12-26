@@ -251,6 +251,9 @@ modules:
         url: https://https.git.savannah.gnu.org/git/denemo.git
         tag: v2.7.0
         commit: ceed2022c4aa7e0251720d6b0a47e7b81e47d061
+        x-checker-data:
+          type: git
+          tag-pattern: ^v([\d.]+)$
       - type: patch
         path: patches/denemo-metainfo-sorted-releases.patch
     post-install:
