@@ -259,6 +259,8 @@ modules:
     post-install:
       # Flatpak expects the icon to be under /app/share/icons
       - mv ${FLATPAK_DEST}/share/pixmaps/org.denemo.Denemo.png ${FLATPAK_DEST}/share/icons/hicolor/128x128/apps/org.denemo.Denemo.png
+      # Use the Github mirror to work around the 502 errors on savannah.gnu.org.
+      - sed -i 's|https://cgit.git.savannah.gnu.org/cgit/denemo.git/plain/screenshots/|https://raw.githubusercontent.com/jbenham2015/Denemo/857cb2c2ceae4dfde5649fb6156d7f6b95833d73/screenshots/|g' ${FLATPAK_DEST}/share/metainfo/org.denemo.Denemo.metainfo.xml
 
   # Rebuild the fontconfig cache after all fonts are installed. The cache
   # generated earlier in the build misses the truetype/denemo subdirectory,
